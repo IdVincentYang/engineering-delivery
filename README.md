@@ -1,6 +1,6 @@
 # Engineering Delivery
 
-组织有明确交接关系的工程任务，覆盖设计、实现、评审与交付。入口是 [SKILL.md](skills/engineering-delivery/SKILL.md)，配套参考和模板分别位于 `references/` 和 `assets/`。
+组织有明确交接关系的工程任务，覆盖设计、实现、评审与交付。入口是 [SKILL.md](SKILL.md)，配套参考和模板分别位于 `references/` 和 `assets/`。
 
 ## 安装到 Codex
 
